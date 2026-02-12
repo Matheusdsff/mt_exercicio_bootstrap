@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./imagens/mar.jpg);
+    background-size: cover;
+    max-width: 100%;
+}
+
+header h1 {
+    margin-left: 170px;
+
+}
+
+.container {
+    display: flex;
+}
+
+.container img {
+    width: 540px;
+    border-radius: 16px;
+}
+
+form {
+    padding: 8px;
+}
+
+button {
+    margin-top: 8px;
+}
